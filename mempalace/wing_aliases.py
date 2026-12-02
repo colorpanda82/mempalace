@@ -60,6 +60,14 @@ WING_ALIASES = {
     # reach marketing_ops / video_studio through normalisation alone)
     "bnm": "brave_new_media",  # bnm, wing_bnm
     "jarvis": "jarvis_ops",  # jarvis, wing_jarvis
+    # 2026-12-02 wing merge (workspace session c5005c09): agent-chosen spellings
+    # that split a client or system across two wings; mirrors diary-flusher.py
+    "bravenew": "brave_new_media",
+    "brave": "brave_new_media",
+    "cris_smile": "cris_smile_studio",
+    "stock_analysis_tool": "stock_tool",
+    "jarvis_infra": "jarvis_ops",
+    "jarvis_setup": "jarvis_ops",
 }
 
 
